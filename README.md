@@ -1,3 +1,7 @@
+
+Live deployed link :   https://tan-stack-query-sebr.vercel.app/products
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
