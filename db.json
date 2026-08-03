@@ -1,0 +1,148 @@
+{
+  "products": [
+    {
+      "id": 3,
+      "title": "TypeFlow Mechanical Keyboard",
+      "description": "Compact mechanical keyboard with tactile switches and customizable RGB lighting.",
+      "category": "Computer Accessories",
+      "brand": "TypeFlow",
+      "price": 74.99,
+      "stock": 31,
+      "rating": 4.8,
+      "thumbnail": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500",
+      "createdAt": "2026-02-02T12:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Glide Pro Wireless Mouse",
+      "description": "Ergonomic wireless mouse with adjustable sensitivity and silent clicking.",
+      "category": "Computer Accessories",
+      "brand": "Glide",
+      "price": 39.99,
+      "stock": 8,
+      "rating": 4.3,
+      "thumbnail": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=500",
+      "createdAt": "2026-02-06T14:20:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Pulse Mini Bluetooth Speaker",
+      "description": "Portable water-resistant Bluetooth speaker with powerful sound and deep bass.",
+      "category": "Audio",
+      "brand": "Pulse",
+      "price": 49.99,
+      "stock": 0,
+      "rating": 4.2,
+      "thumbnail": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500",
+      "createdAt": "2026-02-12T08:45:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "FocusShot Mirrorless Camera",
+      "description": "Lightweight mirrorless camera designed for travel photography and high-quality video.",
+      "category": "Cameras",
+      "brand": "FocusShot",
+      "price": 699,
+      "stock": 5,
+      "rating": 4.9,
+      "thumbnail": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500",
+      "createdAt": "2026-02-21T11:10:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "UrbanTrail Laptop Backpack",
+      "description": "Water-resistant backpack with padded laptop section and multiple storage pockets.",
+      "category": "Bags",
+      "brand": "UrbanTrail",
+      "price": 59.95,
+      "stock": 19,
+      "rating": 4.5,
+      "thumbnail": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+      "createdAt": "2026-03-04T13:25:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "StrideFlex Running Shoes",
+      "description": "Lightweight running shoes with responsive cushioning and breathable material.",
+      "category": "Footwear",
+      "brand": "StrideFlex",
+      "price": 94.99,
+      "stock": 27,
+      "rating": 4.6,
+      "thumbnail": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+      "createdAt": "2026-03-11T10:05:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "HydraSteel Water Bottle",
+      "description": "Insulated stainless-steel bottle that keeps drinks cold or hot for hours.",
+      "category": "Lifestyle",
+      "brand": "HydraSteel",
+      "price": 24.99,
+      "stock": 42,
+      "rating": 4.7,
+      "thumbnail": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500",
+      "createdAt": "2026-03-16T16:40:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "ViewEdge 27-inch Monitor",
+      "description": "High-resolution IPS monitor with thin bezels for productivity and entertainment.",
+      "category": "Displays",
+      "brand": "ViewEdge",
+      "price": 279.99,
+      "stock": 7,
+      "rating": 4.6,
+      "thumbnail": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500",
+      "createdAt": "2026-04-01T14:15:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "ErgoNest Office Chair",
+      "description": "Ergonomic office chair with lumbar support, adjustable height and mesh back.",
+      "category": "Home Office",
+      "brand": "ErgoNest",
+      "price": 219,
+      "stock": 4,
+      "rating": 4.5,
+      "thumbnail": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500",
+      "createdAt": "2026-04-08T12:50:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "ConnectX USB-C Hub",
+      "description": "Multiport USB-C hub with HDMI, card reader and high-speed USB connections.",
+      "category": "Computer Accessories",
+      "brand": "ConnectX",
+      "price": 54.99,
+      "stock": 11,
+      "rating": 4.2,
+      "thumbnail": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=500",
+      "createdAt": "2026-04-19T17:10:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "ClearCall USB Microphone",
+      "description": "Plug-and-play condenser microphone for meetings, streaming and voice recording.",
+      "category": "Audio",
+      "brand": "ClearCall",
+      "price": 79,
+      "stock": 9,
+      "rating": 4.5,
+      "thumbnail": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=500",
+      "createdAt": "2026-04-25T11:45:00.000Z"
+    },
+    {
+      "title": "Nova",
+      "description": "notjidnd jbjkdjf",
+      "category": "Wearables",
+      "brand": "Dolce & Gabbana",
+      "price": 40,
+      "stock": 44,
+      "rating": 3,
+      "thumbnail": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+      "createdAt": "2026-08-03T11:10:12.580Z",
+      "id": 16
+    }
+  ]
+}
